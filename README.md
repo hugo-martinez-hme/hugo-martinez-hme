@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hugo Martínez Estévez
 
-<!--
-**hugo-martinez-hme/hugo-martinez-hme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fourth-year Artificial Intelligence student at the Universidade de Vigo, with a particular interest in computer vision, scientific machine learning and research software engineering.
 
-Here are some ideas to get you started:
+I enjoy developing algorithms, designing reproducible experiments and investigating the reliability and limitations of computational models, particularly in scientific applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected Projects
+
+| Project | Research and technical focus |
+| --- | --- |
+| [AstroLens Uncertainty](https://github.com/hugo-martinez-hme/astrolens-uncertainty) | Scientific imaging, convolutional and Transformer architectures, predictive uncertainty and selective prediction. |
+| [Bayesian Astrophysical Transients](https://github.com/hugo-martinez-hme/bayesian-astrophysical-transients) | Bayesian inference, scientific data integration and observation planning under uncertainty. Collaborative academic project. |
+| [NLP Fundamentals](https://github.com/hugo-martinez-hme/nlp-fundamentals) | From-scratch NLP algorithms, numerical computing and performance optimization. |
+
+## Technical Interests
+
+- Computer Vision and Scientific Machine Learning
+- Probabilistic Modelling and Uncertainty Quantification
+- Algorithm Design and Numerical Computing
+- Research Software Engineering and Reproducible Research
